@@ -1,0 +1,1 @@
+This is Space and Time complexity chapter , so it doesn't have any code . It is totally theoretical , you don't have to learn anything just go and revise it.
